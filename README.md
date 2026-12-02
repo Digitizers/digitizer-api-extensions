@@ -90,6 +90,10 @@ All write operations require WordPress authentication (Application Password reco
 ### v1.0.0
 - Initial release: FAQ read/write + bulk endpoint
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio).
+
 ## License
 
 GPL v2 or later
